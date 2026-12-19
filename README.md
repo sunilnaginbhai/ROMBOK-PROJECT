@@ -1,44 +1,11 @@
-# LOMBOK Website 🌿
+# LOMBOK · Wellness landing page
 
-A simple and clean wellness website made using HTML and CSS.
-This project is inspired by mindfulness, healthy living, and minimal design.
+A static layout exercise focused on typography, article cards and whitespace. The [HTML](./index.html) defines the page structure and the [stylesheet](./style.css) arranges the sections with Flexbox.
 
-## 🚀 Live Demo
+[GitHub Pages](https://sunilnaginbhai.github.io/ROMBOK-PROJECT/)
 
-* GitHub Pages:
-  [https://sunilnaginbhai.github.io/ROMBOK-PROJECT/](https://sunilnaginbhai.github.io/ROMBOK-PROJECT/)
+[Project website](https://rombok-project.vercel.app)
 
-* Vercel:
-  [https://rombok-project.vercel.app/](https://rombok-project.vercel.app/)
+## Run locally
 
-## 🛠️ Technologies Used
-
-* HTML5
-* CSS3
-* Flexbox
-
-## ✨ Features
-
-* Responsive design
-* Clean UI
-* Simple layout
-* Modern typography
-
-## 📂 Project Files
-
-```bash id="lysp2w"
-ROMBOK-PROJECT/
-│
-├── index.html
-├── style.css
-└── images/
-```
-
-## 👨‍💻 Author
-
-Made by **Sunil**
-
-GitHub:
-[https://github.com/sunilnaginbhai/ROMBOK-PROJECT](https://github.com/sunilnaginbhai/ROMBOK-PROJECT)
-
-⭐ Feel free to star the repository if you like the project.
+Serve the repository with `python -m http.server 8000` and open http://localhost:8000. No package installation is required.
